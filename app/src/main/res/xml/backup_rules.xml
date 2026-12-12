@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Victorious Framework: Android 11 and older. The router login never goes into a backup. -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="router.xml" />
+</full-backup-content>
