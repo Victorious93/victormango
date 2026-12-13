@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Victorious Framework: Android 12 and newer. The router login never goes into a cloud backup
+     or a device-to-device transfer; its Keystore key stays on this device anyway. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="router.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="router.xml" />
+    </device-transfer>
+</data-extraction-rules>
