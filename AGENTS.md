@@ -15,7 +15,11 @@ Shared fleet standard: [victorious-fleet CLAUDE.md](https://github.com/Victoriou
 
 Concrete work an agent can pick up. Re-check the default branch, open pull requests, and these sources before starting, because another agent may already be on the item.
 
-- No open issue is filed. Read `ROADMAP.md`, `README.md` and the open pull requests, then pick the next unfinished item recorded there and name it in your pull request.
+- M1: Protect the router login (from `ROADMAP.md`)
+- M2: SHA-crypt login (alg 5 and 6) (from `ROADMAP.md`)
+- M3: Wire the stub screens (from `ROADMAP.md`)
+- M4: HTTPS with first-use pin (from `ROADMAP.md`)
+- M5: Profile import (from `ROADMAP.md`)
 
 ## Fleet rules for coding agents
 
